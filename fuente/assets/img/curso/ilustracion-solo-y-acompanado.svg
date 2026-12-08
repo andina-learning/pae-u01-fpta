@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img"
+     aria-label="Dos escalones. En el bajo, con el rótulo «de manera autónoma», un estudiante solo. En el alto, con el rótulo «con la guía de alguien más capaz», el mismo estudiante junto a otra persona. La franja que separa las dos alturas está en amarillo y dice «zona de desarrollo próximo».">
+  <!-- Ilustración de marca · Universidad Andina Virtual · pae-u01-fpta · tema 2 (cuerpo · «Vygotsky: el aprendizaje como proceso mediado»)
+       Concepto (DI): «La distancia entre lo que una persona puede hacer de manera autónoma y lo que puede hacer con la
+       guía de alguien más capaz.»
+       Único amarillo: la franja entre las dos alturas (la zona de desarrollo próximo).
+       Rótulos literales del DI: «de manera autónoma», «con la guía de alguien más capaz», «zona de desarrollo próximo». -->
+  <defs>
+    <linearGradient id="ilu-solo-y-acompanado-fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#E6F3FA"/>
+      <stop offset="55%"  stop-color="#E8EDF5"/>
+      <stop offset="100%" stop-color="#F5F8FB"/>
+    </linearGradient>
+    <clipPath id="ilu-solo-y-acompanado-corte"><rect width="1200" height="400" rx="18"/></clipPath>
+    <filter id="ilu-solo-y-acompanado-sombra" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#132B41" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#ilu-solo-y-acompanado-corte)">
+    <rect width="1200" height="400" fill="url(#ilu-solo-y-acompanado-fondo)"/>
+    <circle cx="600" cy="200" r="240" fill="#FFFFFF" opacity=".45"/>
+
+    <!-- ══ Suelo ══ -->
+    <rect x="90" y="320" width="1020" height="14" rx="6" fill="#132B41"/>
+
+    <!-- ══ Lo que puede hacer de manera autónoma: el escalón bajo ══ -->
+    <g filter="url(#ilu-solo-y-acompanado-sombra)">
+      <rect x="170" y="260" width="360" height="62" rx="12" fill="#FFFFFF" stroke="#00417B" stroke-width="6"/>
+    </g>
+    <circle cx="350" cy="164" r="26" fill="#FFFFFF" stroke="#3A93D0" stroke-width="6"/>
+    <path d="M324 162A26 26 0 0 1 374 150Q356 160 324 162Z" fill="#3A93D0"/>
+    <path d="M308 257V238Q308 196 350 196Q392 196 392 238V257Z" fill="#3A93D0"/>
+
+    <!-- ══ Lo que puede hacer con la guía de alguien más capaz: el escalón alto ══ -->
+    <g filter="url(#ilu-solo-y-acompanado-sombra)">
+      <rect x="640" y="160" width="390" height="162" rx="12" fill="#FFFFFF" stroke="#00417B" stroke-width="6"/>
+    </g>
+    <!-- La franja entre las dos alturas: ÚNICO AMARILLO -->
+    <path d="M643 260V172Q643 163 652 163H1018Q1027 163 1027 172V260Z" fill="#F0B443"/>
+    <!-- La altura que alcanza solo, llevada hasta el escalón alto -->
+    <path d="M536 260H1027" stroke="#00417B" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 12"/>
+
+    <!-- El mismo estudiante -->
+    <circle cx="780" cy="64" r="26" fill="#FFFFFF" stroke="#3A93D0" stroke-width="6"/>
+    <path d="M754 62A26 26 0 0 1 804 50Q786 60 754 62Z" fill="#3A93D0"/>
+    <path d="M738 157V138Q738 96 780 96Q822 96 822 138V157Z" fill="#3A93D0"/>
+    <!-- Alguien más capaz -->
+    <circle cx="890" cy="64" r="26" fill="#FFFFFF" stroke="#00417B" stroke-width="6"/>
+    <path d="M864 62A26 26 0 0 1 914 50Q896 60 864 62Z" fill="#00417B"/>
+    <path d="M848 157V138Q848 96 890 96Q932 96 932 138V157Z" fill="#00417B"/>
+  </g>
+
+  <!-- Los rótulos: las palabras del DI -->
+  <g font-family="Manrope, system-ui, sans-serif" font-size="17" font-weight="600" fill="#132B41" text-anchor="middle">
+    <text x="835" y="217">zona de desarrollo próximo</text>
+    <text x="350" y="372">de manera autónoma</text>
+    <text x="835" y="372">con la guía de alguien más capaz</text>
+  </g>
+</svg>

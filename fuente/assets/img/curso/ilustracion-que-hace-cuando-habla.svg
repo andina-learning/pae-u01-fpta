@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img"
+     aria-label="Dos escenas con un docente que le habla a un estudiante. En la primera, con el rótulo «El expositor explica el contenido», el globo del docente dice «esto funciona así». En la segunda, con el rótulo «el mediador explica el proceso», el globo es amarillo y dice «¿qué pasaría si cambiara este supuesto?».">
+  <!-- Ilustración de marca · Universidad Andina Virtual · pae-u01-fpta · tema 3 (cuerpo · «El enfoque mediador»)
+       Concepto (DI): «Lo que distingue al mediador del expositor no es que hable menos, sino qué hace cuando habla. […]
+       Una intervención mediadora típica no es “esto funciona así”, sino “¿qué pasaría si cambiara este supuesto?”.»
+       Único amarillo: el globo del mediador (la pregunta).
+       Rótulos literales del DI: «El expositor explica el contenido», «el mediador explica el proceso», «esto funciona así»,
+       «¿qué pasaría si cambiara este supuesto?». -->
+  <defs>
+    <linearGradient id="ilu-que-hace-cuando-habla-fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#E6F3FA"/>
+      <stop offset="55%"  stop-color="#E8EDF5"/>
+      <stop offset="100%" stop-color="#F5F8FB"/>
+    </linearGradient>
+    <clipPath id="ilu-que-hace-cuando-habla-corte"><rect width="1200" height="400" rx="18"/></clipPath>
+    <filter id="ilu-que-hace-cuando-habla-sombra" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#132B41" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#ilu-que-hace-cuando-habla-corte)">
+    <rect width="1200" height="400" fill="url(#ilu-que-hace-cuando-habla-fondo)"/>
+    <circle cx="600" cy="200" r="240" fill="#FFFFFF" opacity=".45"/>
+
+    <!-- ══ El expositor ══ -->
+    <rect x="90" y="320" width="450" height="14" rx="6" fill="#132B41"/>
+    <!-- el docente -->
+    <circle cx="180" cy="227" r="26" fill="#FFFFFF" stroke="#00417B" stroke-width="6"/>
+    <path d="M154 225A26 26 0 0 1 204 213Q186 223 154 225Z" fill="#00417B"/>
+    <path d="M138 320V301Q138 259 180 259Q222 259 222 301V320Z" fill="#00417B"/>
+    <!-- el estudiante -->
+    <circle cx="450" cy="227" r="26" fill="#FFFFFF" stroke="#3A93D0" stroke-width="6"/>
+    <path d="M476 225A26 26 0 0 0 426 213Q444 223 476 225Z" fill="#3A93D0"/>
+    <path d="M408 320V301Q408 259 450 259Q492 259 492 301V320Z" fill="#3A93D0"/>
+    <!-- lo que dice: una afirmación -->
+    <g filter="url(#ilu-que-hace-cuando-habla-sombra)">
+      <path d="M148 70H412Q430 70 430 88V136Q430 154 412 154H212L184 186L178 154H148Q130 154 130 136V88Q130 70 148 70Z"
+            fill="#FFFFFF" stroke="#00417B" stroke-width="6" stroke-linejoin="round"/>
+    </g>
+
+    <!-- ══ El mediador ══ -->
+    <rect x="660" y="320" width="450" height="14" rx="6" fill="#132B41"/>
+    <!-- el docente -->
+    <circle cx="750" cy="227" r="26" fill="#FFFFFF" stroke="#00417B" stroke-width="6"/>
+    <path d="M724 225A26 26 0 0 1 774 213Q756 223 724 225Z" fill="#00417B"/>
+    <path d="M708 320V301Q708 259 750 259Q792 259 792 301V320Z" fill="#00417B"/>
+    <!-- el estudiante -->
+    <circle cx="1020" cy="227" r="26" fill="#FFFFFF" stroke="#3A93D0" stroke-width="6"/>
+    <path d="M1046 225A26 26 0 0 0 996 213Q1014 223 1046 225Z" fill="#3A93D0"/>
+    <path d="M978 320V301Q978 259 1020 259Q1062 259 1062 301V320Z" fill="#3A93D0"/>
+    <!-- lo que dice: una pregunta. ÚNICO AMARILLO -->
+    <g filter="url(#ilu-que-hace-cuando-habla-sombra)">
+      <path d="M718 70H1082Q1100 70 1100 88V136Q1100 154 1082 154H782L754 186L748 154H718Q700 154 700 136V88Q700 70 718 70Z"
+            fill="#F0B443" stroke="#F0B443" stroke-width="6" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- Los rótulos: las palabras del DI -->
+  <g font-family="Manrope, system-ui, sans-serif" font-size="17" font-weight="600" fill="#132B41" text-anchor="middle">
+    <text x="280" y="118">esto funciona así</text>
+    <text x="900" y="118">¿qué pasaría si cambiara este supuesto?</text>
+    <text x="315" y="372">El expositor explica el contenido</text>
+    <text x="885" y="372">el mediador explica el proceso</text>
+  </g>
+</svg>

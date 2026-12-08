@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img"
+     aria-label="Dos hojas. La de la izquierda, con el rótulo «resultado de aprendizaje», lleva la palabra «diseña» resaltada en amarillo. La de la derecha, con el rótulo «evaluación», es una prueba de cuatro opciones para marcar que pide «identifique la definición correcta». Entre las dos, un signo de «distinto».">
+  <!-- Ilustración de marca · Universidad Andina Virtual · pae-u01-fpta · tema 3 (cuerpo · «El criterio que ordena la decisión: alineación constructiva»)
+       Concepto (DI): «si el verbo del resultado de aprendizaje no aparece en la actividad ni en la evaluación, el diseño no
+       está alineado. Un resultado que dice “diseña” y una evaluación que pide “identifique la definición correcta” están
+       desalineados».
+       Único amarillo: el verbo del resultado («diseña»).
+       Rótulos literales del DI: «diseña», «identifique la definición correcta», «resultado de aprendizaje», «evaluación». -->
+  <defs>
+    <linearGradient id="ilu-el-verbo-no-aparece-fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#E6F3FA"/>
+      <stop offset="55%"  stop-color="#E8EDF5"/>
+      <stop offset="100%" stop-color="#F5F8FB"/>
+    </linearGradient>
+    <clipPath id="ilu-el-verbo-no-aparece-corte"><rect width="1200" height="400" rx="18"/></clipPath>
+    <filter id="ilu-el-verbo-no-aparece-sombra" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#132B41" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#ilu-el-verbo-no-aparece-corte)">
+    <rect width="1200" height="400" fill="url(#ilu-el-verbo-no-aparece-fondo)"/>
+    <circle cx="600" cy="200" r="240" fill="#FFFFFF" opacity=".45"/>
+
+    <!-- ══ El resultado de aprendizaje ══ -->
+    <g filter="url(#ilu-el-verbo-no-aparece-sombra)">
+      <rect x="100" y="50" width="380" height="270" rx="14" fill="#FFFFFF" stroke="#00417B" stroke-width="4"/>
+    </g>
+    <path d="M130 86H330" stroke="#00417B" stroke-width="9" stroke-linecap="round"/>
+    <!-- El verbo: ÚNICO AMARILLO -->
+    <rect x="130" y="118" width="124" height="46" rx="23" fill="#F0B443"/>
+    <path d="M272 141H450M130 200H450M130 228H450M130 256H380" stroke="#9299A0" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- ══ No coinciden ══ -->
+    <path d="M572 184H628M572 216H628M616 164L584 236" fill="none" stroke="#132B41" stroke-width="8" stroke-linecap="round"/>
+
+    <!-- ══ La evaluación ══ -->
+    <g filter="url(#ilu-el-verbo-no-aparece-sombra)">
+      <rect x="720" y="50" width="380" height="270" rx="14" fill="#FFFFFF" stroke="#00417B" stroke-width="4"/>
+    </g>
+    <path d="M750 86H950" stroke="#00417B" stroke-width="9" stroke-linecap="round"/>
+    <!-- lo que pide -->
+    <rect x="740" y="118" width="340" height="46" rx="23" fill="#FFFFFF" stroke="#3A93D0" stroke-width="4"/>
+    <!-- cuatro opciones para marcar -->
+    <g fill="#FFFFFF" stroke="#00417B" stroke-width="4">
+      <circle cx="760" cy="200" r="9"/><circle cx="760" cy="228" r="9"/><circle cx="760" cy="256" r="9"/><circle cx="760" cy="284" r="9"/>
+    </g>
+    <path d="M786 200H1050M786 228H1010M786 256H1040M786 284H980" stroke="#9299A0" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Los rótulos: las palabras del DI -->
+  <g font-family="Manrope, system-ui, sans-serif" font-size="17" font-weight="600" fill="#132B41" text-anchor="middle">
+    <text x="192" y="147">diseña</text>
+    <text x="910" y="147">identifique la definición correcta</text>
+    <text x="290" y="372">resultado de aprendizaje</text>
+    <text x="910" y="372">evaluación</text>
+  </g>
+</svg>

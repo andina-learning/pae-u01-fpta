@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img"
+     aria-label="Una persona en el centro, unida por cuatro líneas amarillas a cuatro tarjetas: una con una persona, con el rótulo «personas»; una con un documento, con el rótulo «fuentes»; una con un grupo de tres, con el rótulo «comunidades»; y una con un equipo de cómputo, con el rótulo «sistemas».">
+  <!-- Ilustración de marca · Universidad Andina Virtual · pae-u01-fpta · tema 2 (cuerpo · «Siemens: aprender cuando el conocimiento está en la red»)
+       Concepto (DI): «la capacidad de establecer y mantener conexiones —con personas, fuentes, comunidades y sistemas—
+       se vuelve tan importante como el conocimiento acumulado individualmente».
+       Único amarillo: las cuatro conexiones.
+       Rótulos literales del DI: «personas», «fuentes», «comunidades», «sistemas». -->
+  <defs>
+    <linearGradient id="ilu-conocimiento-en-la-red-fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#E6F3FA"/>
+      <stop offset="55%"  stop-color="#E8EDF5"/>
+      <stop offset="100%" stop-color="#F5F8FB"/>
+    </linearGradient>
+    <clipPath id="ilu-conocimiento-en-la-red-corte"><rect width="1200" height="400" rx="18"/></clipPath>
+    <filter id="ilu-conocimiento-en-la-red-sombra" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#132B41" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#ilu-conocimiento-en-la-red-corte)">
+    <rect width="1200" height="400" fill="url(#ilu-conocimiento-en-la-red-fondo)"/>
+    <circle cx="600" cy="200" r="240" fill="#FFFFFF" opacity=".45"/>
+
+    <!-- ══ Las conexiones: ÚNICO AMARILLO ══ -->
+    <g fill="none" stroke="#F0B443" stroke-width="7" stroke-linecap="round">
+      <path d="M262 116L566 232"/>
+      <path d="M442 262L560 262"/>
+      <path d="M758 262L640 262"/>
+      <path d="M938 116L634 232"/>
+    </g>
+    <g fill="#F0B443">
+      <circle cx="262" cy="116" r="10"/>
+      <circle cx="442" cy="262" r="10"/>
+      <circle cx="758" cy="262" r="10"/>
+      <circle cx="938" cy="116" r="10"/>
+    </g>
+
+    <!-- ══ Quien aprende ══ -->
+    <rect x="490" y="306" width="220" height="14" rx="6" fill="#132B41"/>
+    <circle cx="600" cy="176" r="30" fill="#FFFFFF" stroke="#3A93D0" stroke-width="6"/>
+    <path d="M570 174A30 30 0 0 1 628 160Q607 172 570 174Z" fill="#3A93D0"/>
+    <path d="M550 306V274Q550 214 600 214Q650 214 650 274V306Z" fill="#3A93D0"/>
+
+    <!-- ══ Personas ══ -->
+    <g filter="url(#ilu-conocimiento-en-la-red-sombra)">
+      <rect x="100" y="60" width="150" height="112" rx="12" fill="#FFFFFF" stroke="#00417B" stroke-width="6"/>
+    </g>
+    <circle cx="175" cy="100" r="15" fill="#FFFFFF" stroke="#00417B" stroke-width="5"/>
+    <path d="M149 154V140Q149 120 175 120Q201 120 201 140V154Z" fill="#00417B"/>
+
+    <!-- ══ Fuentes ══ -->
+    <g filter="url(#ilu-conocimiento-en-la-red-sombra)">
+      <rect x="280" y="206" width="150" height="112" rx="12" fill="#FFFFFF" stroke="#00417B" stroke-width="6"/>
+    </g>
+    <path d="M327 226H371L385 240V298H327Z" fill="#FFFFFF" stroke="#132B41" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M339 250H361" stroke="#3A93D0" stroke-width="5" stroke-linecap="round"/>
+    <path d="M339 266H373M339 282H367" stroke="#9299A0" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- ══ Comunidades ══ -->
+    <g filter="url(#ilu-conocimiento-en-la-red-sombra)">
+      <rect x="770" y="206" width="150" height="112" rx="12" fill="#FFFFFF" stroke="#00417B" stroke-width="6"/>
+    </g>
+    <circle cx="808" cy="254" r="11" fill="#FFFFFF" stroke="#3A93D0" stroke-width="4"/>
+    <path d="M790 298V286Q790 270 808 270Q826 270 826 286V298Z" fill="#3A93D0"/>
+    <circle cx="882" cy="254" r="11" fill="#FFFFFF" stroke="#3A93D0" stroke-width="4"/>
+    <path d="M864 298V286Q864 270 882 270Q900 270 900 286V298Z" fill="#3A93D0"/>
+    <circle cx="845" cy="242" r="12" fill="#FFFFFF" stroke="#00417B" stroke-width="4"/>
+    <path d="M825 298V278Q825 259 845 259Q865 259 865 278V298Z" fill="#00417B" stroke="#FFFFFF" stroke-width="3"/>
+
+    <!-- ══ Sistemas ══ -->
+    <g filter="url(#ilu-conocimiento-en-la-red-sombra)">
+      <rect x="950" y="60" width="150" height="112" rx="12" fill="#FFFFFF" stroke="#00417B" stroke-width="6"/>
+    </g>
+    <rect x="991" y="80" width="68" height="20" rx="5" fill="#132B41"/>
+    <rect x="991" y="106" width="68" height="20" rx="5" fill="#132B41"/>
+    <rect x="991" y="132" width="68" height="20" rx="5" fill="#132B41"/>
+    <g fill="#3A93D0">
+      <circle cx="1003" cy="90" r="4"/><circle cx="1003" cy="116" r="4"/><circle cx="1003" cy="142" r="4"/>
+    </g>
+    <path d="M1018 90H1048M1018 116H1048M1018 142H1048" stroke="#9299A0" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Los rótulos: las palabras del DI -->
+  <g font-family="Manrope, system-ui, sans-serif" font-size="17" font-weight="600" fill="#132B41" text-anchor="middle">
+    <text x="175" y="202">personas</text>
+    <text x="1025" y="202">sistemas</text>
+    <text x="355" y="348">fuentes</text>
+    <text x="845" y="348">comunidades</text>
+  </g>
+</svg>

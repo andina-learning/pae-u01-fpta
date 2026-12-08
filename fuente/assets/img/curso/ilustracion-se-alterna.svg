@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img"
+     aria-label="Un estudiante sentado a un escritorio, entre una pantalla donde un docente explica, con el rótulo «escucha su explicación», y un teléfono con un mensaje, con el rótulo «responde un mensaje». Sobre su cabeza, dos flechas amarillas van de la pantalla al teléfono y del teléfono a la pantalla.">
+  <!-- Ilustración de marca · Universidad Andina Virtual · pae-u01-fpta · tema 1 (cuerpo · «Atención»)
+       Concepto (DI): «La atención no se divide: se alterna, y alternar cuesta. Cuando un estudiante escucha su
+       explicación mientras responde un mensaje, no está haciendo dos cosas a la vez; está cambiando de tarea repetidamente».
+       Único amarillo: las flechas de ida y vuelta (el cambio de tarea).
+       Rótulos literales del DI: «escucha su explicación», «responde un mensaje». -->
+  <defs>
+    <linearGradient id="ilu-se-alterna-fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#E6F3FA"/>
+      <stop offset="55%"  stop-color="#E8EDF5"/>
+      <stop offset="100%" stop-color="#F5F8FB"/>
+    </linearGradient>
+    <clipPath id="ilu-se-alterna-corte"><rect width="1200" height="400" rx="18"/></clipPath>
+    <filter id="ilu-se-alterna-sombra" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#132B41" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#ilu-se-alterna-corte)">
+    <rect width="1200" height="400" fill="url(#ilu-se-alterna-fondo)"/>
+    <circle cx="600" cy="200" r="240" fill="#FFFFFF" opacity=".45"/>
+
+    <!-- ══ La explicación del docente, en pantalla ══ -->
+    <path d="M275 232V286M222 288H328" stroke="#132B41" stroke-width="10" stroke-linecap="round"/>
+    <g filter="url(#ilu-se-alterna-sombra)">
+      <rect x="130" y="70" width="290" height="164" rx="12" fill="#FFFFFF" stroke="#00417B" stroke-width="6"/>
+    </g>
+    <circle cx="196" cy="130" r="17" fill="#FFFFFF" stroke="#00417B" stroke-width="5"/>
+    <path d="M179 128A17 17 0 0 1 211 121Q202 126 179 128Z" fill="#00417B"/>
+    <path d="M168 231V178Q168 154 196 154Q224 154 224 178V231Z" fill="#00417B"/>
+    <path d="M256 108H386" stroke="#3A93D0" stroke-width="7" stroke-linecap="round"/>
+    <path d="M256 134H386M256 158H372M256 182H340" stroke="#9299A0" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- ══ El estudiante ══ -->
+    <circle cx="612" cy="204" r="26" fill="#FFFFFF" stroke="#3A93D0" stroke-width="6"/>
+    <path d="M586 202A26 26 0 0 1 636 190Q618 200 586 202Z" fill="#3A93D0"/>
+    <path d="M570 300V278Q570 236 612 236Q654 236 654 278V300Z" fill="#3A93D0"/>
+    <!-- ══ Escritorio ══ -->
+    <rect x="90" y="290" width="1020" height="14" rx="6" fill="#132B41"/>
+
+    <!-- ══ El mensaje, en el teléfono ══ -->
+    <rect x="820" y="140" width="92" height="150" rx="16" fill="#132B41"/>
+    <rect x="829" y="154" width="74" height="120" rx="7" fill="#FFFFFF"/>
+    <rect x="836" y="164" width="46" height="18" rx="9" fill="#C2C4C4"/>
+    <rect x="850" y="190" width="46" height="18" rx="9" fill="#3A93D0"/>
+    <rect x="836" y="216" width="34" height="18" rx="9" fill="#C2C4C4"/>
+
+    <!-- ══ De una tarea a la otra, y de vuelta: ÚNICO AMARILLO ══ -->
+    <g fill="none" stroke="#F0B443" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M446 112Q612 14 792 122"/>
+      <path d="M768.0 121.6L792 122L780.4 101.0"/>
+      <path d="M792 158Q612 78 446 152"/>
+      <path d="M460.1 132.6L446 152L469.9 154.5"/>
+    </g>
+  </g>
+
+  <!-- Los rótulos: las palabras del DI -->
+  <g font-family="Manrope, system-ui, sans-serif" font-size="17" font-weight="600" fill="#132B41" text-anchor="middle">
+    <text x="275" y="372">escucha su explicación</text>
+    <text x="866" y="372">responde un mensaje</text>
+  </g>
+</svg>

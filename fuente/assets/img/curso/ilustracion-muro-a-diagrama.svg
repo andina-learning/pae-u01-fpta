@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img"
+     aria-label="Dos láminas. La de la izquierda, con el rótulo «muro de texto teórico», está llena: doce líneas de texto, una tabla en el centro y un gráfico en una esquina. La de la derecha, con el rótulo «diagrama de decisión», tiene solo tres datos que llegan a un rombo amarillo del que salen dos caminos. Una flecha lleva de la primera a la segunda.">
+  <!-- Ilustración de marca · Universidad Andina Virtual · pae-u01-fpta · tema 1 (cuerpo · caso de la lámina de NIC 36)
+       Concepto (DI): «la lámina pasa de ser un muro de texto teórico a un diagrama de decisión con tres datos numéricos clave.»
+       Lámina original (DI): «un bloque de 12 líneas de texto legal…, un gráfico del flujo de efectivo en una esquina y una
+       tabla comparativa con la NIC 16 en el centro». Los datos no llevan cifras: el DI no las da.
+       Único amarillo: el rombo de la decisión. Rótulos literales del DI: «muro de texto teórico», «diagrama de decisión». -->
+  <defs>
+    <linearGradient id="ilu-muro-a-diagrama-fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#E6F3FA"/>
+      <stop offset="55%"  stop-color="#E8EDF5"/>
+      <stop offset="100%" stop-color="#F5F8FB"/>
+    </linearGradient>
+    <clipPath id="ilu-muro-a-diagrama-corte"><rect width="1200" height="400" rx="18"/></clipPath>
+    <filter id="ilu-muro-a-diagrama-sombra" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#132B41" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#ilu-muro-a-diagrama-corte)">
+    <rect width="1200" height="400" fill="url(#ilu-muro-a-diagrama-fondo)"/>
+    <circle cx="600" cy="200" r="240" fill="#FFFFFF" opacity=".45"/>
+
+    <!-- ══ Lámina original: el muro ══ -->
+    <g filter="url(#ilu-muro-a-diagrama-sombra)">
+      <rect x="80" y="40" width="440" height="290" rx="14" fill="#FFFFFF" stroke="#00417B" stroke-width="4"/>
+    </g>
+    <path d="M106 70H400" stroke="#00417B" stroke-width="9" stroke-linecap="round"/>
+    <!-- doce líneas de texto legal -->
+    <path d="M106 98H252M106 116H244M106 134H252M106 152H236M106 170H248M106 188H252M106 206H230M106 224H252M106 242H242M106 260H250M106 278H252M106 296H202" stroke="#9299A0" stroke-width="5" stroke-linecap="round"/>
+    <!-- la tabla comparativa, en el centro -->
+    <rect x="272" y="96" width="150" height="150" rx="6" fill="#FFFFFF" stroke="#3A93D0" stroke-width="4"/>
+    <path d="M272 99H422V126H272Z" fill="#3A93D0"/>
+    <path d="M272 156H422M272 186H422M272 216H422M322 96V246M372 96V246" stroke="#3A93D0" stroke-width="3"/>
+    <!-- el gráfico, en una esquina -->
+    <path d="M436 250V308H504" fill="none" stroke="#166B8D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M448 300V282M462 300V268M476 300V276M490 300V256" stroke="#5BA3BD" stroke-width="8" stroke-linecap="round"/>
+
+    <!-- ══ De una a otra ══ -->
+    <path d="M556 185H640M620 165L640 185L620 205" fill="none" stroke="#132B41" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- ══ Lámina revisada: diagrama de decisión con tres datos ══ -->
+    <g filter="url(#ilu-muro-a-diagrama-sombra)">
+      <rect x="680" y="40" width="440" height="290" rx="14" fill="#FFFFFF" stroke="#00417B" stroke-width="4"/>
+    </g>
+    <path d="M706 70H900" stroke="#00417B" stroke-width="9" stroke-linecap="round"/>
+    <path d="M806 136L880 200M806 200H880M806 264L880 200M964 200L1016 142M964 200L1016 258" fill="none" stroke="#00417B" stroke-width="4" stroke-linecap="round"/>
+    <g fill="#3A93D0">
+      <rect x="722" y="116" width="84" height="40" rx="8"/>
+      <rect x="722" y="180" width="84" height="40" rx="8"/>
+      <rect x="722" y="244" width="84" height="40" rx="8"/>
+    </g>
+    <path d="M738 136H778M738 200H790M738 264H770" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+    <rect x="1016" y="124" width="76" height="36" rx="18" fill="#00417B"/>
+    <rect x="1016" y="240" width="76" height="36" rx="18" fill="#FFFFFF" stroke="#00417B" stroke-width="4"/>
+    <!-- La decisión: ÚNICO AMARILLO -->
+    <path d="M878 200L922 156L966 200L922 244Z" fill="#F0B443" stroke="#F0B443" stroke-width="6" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Los rótulos: las palabras del DI -->
+  <g font-family="Manrope, system-ui, sans-serif" font-size="17" font-weight="600" fill="#132B41" text-anchor="middle">
+    <text x="300" y="372">muro de texto teórico</text>
+    <text x="900" y="372">diagrama de decisión</text>
+  </g>
+</svg>
